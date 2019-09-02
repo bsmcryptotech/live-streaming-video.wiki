@@ -9,3 +9,5 @@ User interface: Laravel platform.<br/>
 Live streaming video capabilities: Jitsi Meet.<br/>
 Blockchain integration: 3rd party integration TBA<br/>
 # Roadmap<br/>  
+9/10/19 Full sales package complete and presenting to prospects.<br/>
+9/30/19 First pre-seed funding applications.<br/>
