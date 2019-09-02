@@ -1,3 +1,10 @@
+# Business Model<br/>
+As an operator of one of our clone platforms, you will be able to receive income from the following sources:<br/>
+1. A percentage of tokens sent from visitors to Paid Experts or Paid Nomads on the platform.<br/>
+2. A percentage of ad revenue.<br/>
+3. 100% of fees from the sale of streaming blocks.<br/>
+4. Passive income from the network.<br/> 
+
 Decentralized Live Streaming Video Platform
 Product description
 Vigilant America Software Licensing Dept.
