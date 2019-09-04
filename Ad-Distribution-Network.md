@@ -15,6 +15,7 @@ The use of a blockchain asset makes the buying and selling of ad credits a simpl
 The____token uses a proof-of-burn protocol.<br/>
 This means each ___ token can only be used one time deliver an impression.<br/>
 Total supply<br/>
+Burn address generator http://gobittest.appspot.com/ProofOfBurn<br/>
 
 Initial total valuation<br/>
 The ___ token burn will generate a total of $1,000,000 to the platform.<br/>
