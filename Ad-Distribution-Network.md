@@ -10,3 +10,14 @@ Each advertiser can select exactly when and where they receive impressions.<br/>
 **Buying and selling ad impressions**<br/>
 In order to facilitate efficient integration across all facets of the MRW testing platform, all initial PPA ad credits will be distributed via tokenized assets called____<br/>
 The use of a blockchain asset makes the buying and selling of ad credits a simple process at all points in the content distribution and network administration processes.<br/>
+<br/>
+**Tokenomics**<br/>
+The____token uses a proof-of-burn protocol.<br/>
+This means each ___ token can only be used one time deliver an impression.<br/>
+Total supply<br/>
+
+Initial total valuation<br/>
+The ___ token burn will generate a total of $1,000,000 to the platform.<br/>
+Token buying power<br/>
+Each token will buy ___ impressions.
+ 
