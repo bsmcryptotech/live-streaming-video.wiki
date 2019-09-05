@@ -1,3 +1,8 @@
+# Pre-launch Product Line<br/>
+While the MRW project is in development, we will offer two products to retail consumers:<br/>
+* Prepaid Ad Blocks<br/>
+* Turnkey Streaming Websites<br/>
+
 # Business Model<br/>
 As an operator of one of our clone platforms, you will be able to receive income from the following sources:<br/>
 1. A percentage of tokens sent from visitors to Paid Experts or Paid Nomads on the platform.<br/>
