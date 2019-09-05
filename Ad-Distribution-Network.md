@@ -21,8 +21,6 @@ Once a token is redeemed for ad distribution, it will be sent to a burn address 
 **Total supply**<br/>
 There are 10,000,000,000 PPAT issued during the first round of ad block sales.<br/>
 <br/>
-Burn address generator http://gobittest.appspot.com/ProofOfBurn<br/>
-
 Initial total valuation<br/>
 The PPAT token burn will generate a total of $1,000,000 to the platform.<br/>
 Token buying power<br/>
