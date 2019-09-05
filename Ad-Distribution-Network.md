@@ -13,10 +13,14 @@ In order to facilitate efficient integration across all facets of the MRW testin
 The use of a blockchain asset makes the buying and selling of ad credits a simple process at all points in the content distribution and network administration processes.<br/>
 <br/>
 **Tokenomics**<br/>
+**Protocol**<br/>
 The PPAT uses a proof-of-burn protocol.<br/>
-This means each token can only be used one time deliver one impression.<br/>
+This means each token can only be used one time to deliver one impression.<br/>
 Once a token is redeemed for ad distribution, it will be sent to a burn address and no longer usable.<br/>
-Total supply<br/>
+<br/>
+**Total supply**<br/>
+There are 10,000,000,000 PPAT issued during the first round of ad block sales.<br/>
+<br/>
 Burn address generator http://gobittest.appspot.com/ProofOfBurn<br/>
 
 Initial total valuation<br/>
