@@ -29,14 +29,16 @@ There are 10,000,000,000 PPAT issued during the first round of ad block sales.<b
 The PPAT token burn will generate a total of $1,000,000 to the platform.<br/>
 <br/>
 **Initial Token Price**<br/>
-Each token will be initially offered at a par rate of approximately $0.0001 per token.
+Each token will be initially offered at a par rate of approximately $0.0001 per token.<br/>
 <br/>
 **Token buying power**<br/>
 Each token will buy 10,000 impressions.<br/>
 <br/>
-Allocation of funds<br/>
+**Allocation of funds**<br/>
+The central purpose of this streaming platform is to create a space where all content providers are compensated for their time and effort.<br/>
+The majority of revenue will be allocated to streamers based on audience size, total streaming duration, and other factors.<br/>
 $600,000 Payouts to Streamers<br/>
-$300,000 Stipend to Team<br/>
+$300,000 Stipends to Team<br/>
 $100,000 System Upgrades<br/> 
 
  
