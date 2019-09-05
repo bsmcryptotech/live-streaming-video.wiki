@@ -1,4 +1,4 @@
-This Wiki contains all information pertinent to the Vigilant America Live Streaming Video Platform Project.<br/>
+This Wiki contains all information pertinent to the revolutionary Live Streaming Video Platform Project brought to you by Vigilant America.<br/>
 The first deployment of this breakthrough technology is the Match Remote Work concept (MRW).<br/>
 Important Links:<br/>
 [Pre-seed Funding Business Plan](https://docdro.id/XWzdew0)<br/>
