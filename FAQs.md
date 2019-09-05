@@ -15,8 +15,7 @@ Q: What makes MRW different from all of the other online communities?<br/>
 A: 1. MRW uses proprietary technology to integrate live streaming capabilities, blockchain, and unique, proven business models.<br/>
 
 <br/>
-
-Q: What is an MVP?
+Q: What is an MVP?<br/>
 **A: A Minimum Viable Product is a product with just enough features to satisfy early customers and provide feedback for future product development.**<br/>
 <br/>
 ## **PrePaid Advertisements**<br/>
