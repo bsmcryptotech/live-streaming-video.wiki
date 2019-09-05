@@ -8,6 +8,7 @@ In July 2019, The FSC code was revised and deployed as the alpha version of our 
 User interface: Laravel platform.<br/> 
 Live streaming video capabilities: Jitsi Meet.<br/>
 Blockchain integration: 3rd party integration TBA<br/>
+Ad network: PrePaid Advertisements<br/>
 # Roadmap<br/>  
 9/10/19 Full sales package complete and presenting to prospects.<br/>
 9/30/19 First pre-seed funding applications.<br/>
