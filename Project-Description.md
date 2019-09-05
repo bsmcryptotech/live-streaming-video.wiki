@@ -1,5 +1,5 @@
 # History<br/>
-Match Remote Work (MRW) is a tech project created by Chrysalis Johnson.<br/>
+Match Remote Work (MRW) is a tech project created by [Chrysalis Johnson](https://linkedin.com/in/cwjohnson7/).<br/>
 MRW uses a proprietary content distribution platform developed by BSM CryptoTech called Full Spectrum Capitalization (FSC). <br/>
 FSC was initially designed to be a self-contained financial ecosystem integrated with advanced blockchain capabilities.<br/>
 When BSM CryptoTech was dissolved in December 2018, Mr. Johnson placed the entire codebase into a private repository.<br/>
