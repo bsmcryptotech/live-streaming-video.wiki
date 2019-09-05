@@ -1,7 +1,7 @@
 # FAQs
 ## **General**<br/>
 Q: Who is behind this project?<br/>
-**A: Vigilant America. Read more about us [here]()**<br/>
+**A: Vigilant America. Read more about us [here](https://medium.com/@savage85302/the-era-of-vigilant-america-is-here-fec67d96b910)**<br/>
 <br/>
 Q: Is live streaming video truly _"The Next Big Thing?"_<br/>
 **A: Over 600 million people are now subscribed to streaming services worldwide, and the average U.S. adult watches 6 hours of video per day. AT&T, Disney, Apple, Viacom, and Discovery all plan to launch their own streaming services in the near future. Sounds pretty big, doesn't it?**<br/>
