@@ -7,14 +7,15 @@ Vigilant America has created a marketing brand called PrePaid Advertisements (PP
 PPA uses modular approach to distributing banners and text-based ads.<br/>
 Each advertiser can select exactly when and where they receive impressions.<br/>
 To learn more about the network of websites, read the [product description for our clone website offering.](https://github.com/bsmcryptotech/live-streaming-video/wiki/Match-Remote-Work-Live-Streaming-Clone-Sites)
-<br/>
+<br/><br/>
 **Buying and selling ad impressions**<br/>
-In order to facilitate efficient integration across all facets of the MRW testing platform, all initial PPA ad credits will be distributed via tokenized assets called____<br/>
+In order to facilitate efficient integration across all facets of the MRW testing platform, all initial PPA ad credits will be distributed via tokenized assets called [PrePaid Advertisements Tokens (PPAT)](https://coindaddy.io/search?network=xcp&q=ppat).<br/>
 The use of a blockchain asset makes the buying and selling of ad credits a simple process at all points in the content distribution and network administration processes.<br/>
 <br/>
 **Tokenomics**<br/>
-The____token uses a proof-of-burn protocol.<br/>
-This means each ___ token can only be used one time deliver an impression.<br/>
+The PPAT uses a proof-of-burn protocol.<br/>
+This means each token can only be used one time deliver one impression.<br/>
+Once a token is redeemed for ad distribution, it will be sent to a burn address and no longer usable.<br/>
 Total supply<br/>
 Burn address generator http://gobittest.appspot.com/ProofOfBurn<br/>
 
