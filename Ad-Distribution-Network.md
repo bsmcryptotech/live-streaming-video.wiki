@@ -18,7 +18,13 @@ Total supply<br/>
 Burn address generator http://gobittest.appspot.com/ProofOfBurn<br/>
 
 Initial total valuation<br/>
-The ___ token burn will generate a total of $1,000,000 to the platform.<br/>
+The PPAT token burn will generate a total of $1,000,000 to the platform.<br/>
 Token buying power<br/>
-Each token will buy ___ impressions.
+Each token will buy 10,000 impressions.<br/>
+<br/>
+Allocation of funds<br/>
+$600,000 Payouts to Streamers<br/>
+$300,000 Stipend to Team<br/>
+$100,000 System Upgrades<br/> 
+
  
