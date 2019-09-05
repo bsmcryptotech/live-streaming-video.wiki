@@ -1,7 +1,7 @@
 # FAQs
 ## **General**<br/>
 Q: Who is behind this project?<br/>
-**A: Vigilant America. Read more about us [here](https://medium.com/@savage85302/the-era-of-vigilant-america-is-here-fec67d96b910)**<br/>
+**A: Vigilant America. Read more about us [here.](https://medium.com/@savage85302/the-era-of-vigilant-america-is-here-fec67d96b910)**<br/>
 <br/>
 Q: Is live streaming video truly _"The Next Big Thing?"_<br/>
 **A: Over 600 million people are now subscribed to streaming services worldwide, and the average U.S. adult watches 6 hours of video per day. AT&T, Disney, Apple, Viacom, and Discovery all plan to launch their own streaming services in the near future. Sounds pretty big, doesn't it?**<br/>
@@ -22,9 +22,9 @@ Q: What is an MVP?
 ## **PrePaid Advertisements**<br/>
 <br/>
 Q: Is PPA just another ponzi/pyramid/recruitment scam?<br/>
-**A: No, PPA is simply a branding campaign used to attract initial advertisers to the platform. We use unconventional business models, but none of them are similar to any of those types of scam.<br/>
+**A: No, PPA is simply a branding campaign used to attract initial advertisers to the platform. We use unconventional business models, but none of them are similar to any of those types of scam.**<br/>
 <br/>
 Q: Why do I need to buy tokens in order to advertise on the platform?<br/>
-**A: The fastest most accurate method to transfer value is by using distributed ledger technology. It only makes sense to integrate blockchain into our ad delivery network?<br/>
+**A: The fastest most accurate method to transfer value is by using distributed ledger technology. It only makes sense to integrate blockchain into our ad delivery network?**<br/>
 <br/>
 Q:  
