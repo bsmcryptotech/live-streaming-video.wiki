@@ -13,6 +13,10 @@ In order to facilitate efficient integration across all facets of the MRW testin
 The use of a blockchain asset makes the buying and selling of ad credits a simple process at all points in the content distribution and network administration processes.<br/>
 <br/>
 **Tokenomics**<br/>
+<br/>
+**Blockchain Platform**<br/>
+PPAT is a Counterparty (XCP) Asset. This is one of the most cost efficient and secure ways of creating tokenized assets. Learn more about the Counterparty project [here](https://counterparty.io/platform/)
+<br/>
 **Protocol**<br/>
 The PPAT uses a proof-of-burn protocol.<br/>
 This means each token can only be used one time to deliver one impression.<br/>
@@ -21,9 +25,13 @@ Once a token is redeemed for ad distribution, it will be sent to a burn address 
 **Total supply**<br/>
 There are 10,000,000,000 PPAT issued during the first round of ad block sales.<br/>
 <br/>
-Initial total valuation<br/>
+**Initial total valuation**<br/>
 The PPAT token burn will generate a total of $1,000,000 to the platform.<br/>
-Token buying power<br/>
+<br/>
+**Initial Token Price**<br/>
+Each token will be initially offered at a par rate of approximately $0.0001 per token.
+<br/>
+**Token buying power**<br/>
 Each token will buy 10,000 impressions.<br/>
 <br/>
 Allocation of funds<br/>
