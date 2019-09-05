@@ -13,6 +13,7 @@ Q: What exactly is Match Remote Work?<br/>
 <br/>
 Q: What makes MRW different from all of the other online communities?<br/>
 A: 1. MRW uses proprietary technology to integrate live streaming capabilities, blockchain, and unique, proven business models.<br/>
+
 <br/>
 
 Q: What is an MVP?
@@ -21,9 +22,9 @@ Q: What is an MVP?
 ## **PrePaid Advertisements**<br/>
 <br/>
 Q: Is PPA just another ponzi/pyramid/recruitment scam?<br/>
-**A: No<br/>
+**A: No, PPA is simply a branding campaign used to attract initial advertisers to the platform. We use unconventional business models, but none of them are similar to any of those types of scam.<br/>
 <br/>
 Q: Why do I need to buy tokens in order to advertise on the platform?<br/>
-**A: <br/>
+**A: The fastest most accurate method to transfer value is by using distributed ledger technology. It only makes sense to integrate blockchain into our ad delivery network?<br/>
 <br/>
 Q:  
