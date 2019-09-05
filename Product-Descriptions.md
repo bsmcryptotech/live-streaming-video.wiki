@@ -1,6 +1,6 @@
 # Pre-launch Product Line<br/>
 While the MRW project is in development, we will offer two products to retail consumers:<br/>
-* Prepaid Ad Blocks<br/>
+* [Prepaid Ad Blocks](https://github.com/bsmcryptotech/live-streaming-video/wiki/Ad-Distribution-Network)<br/>
 * Turnkey Streaming Websites<br/>
 
 # Business Model<br/>
