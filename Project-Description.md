@@ -6,7 +6,7 @@ When BSM CryptoTech was dissolved in December 2018, Mr. Johnson placed the entir
 In July 2019, The FSC code was revised and deployed as the alpha version of our new live streaming video platform, Match Remote Work.<br/>
 # Technology Specifications<br/>
 User interface: Laravel platform.<br/> 
-Live streaming video capabilities: Jitsi Meet.<br/>
+Live streaming video integration: Jitsi Meet.<br/>
 Blockchain integration: 3rd party integration TBA<br/>
 Ad network: PrePaid Advertisements<br/>
 # Roadmap<br/>  
