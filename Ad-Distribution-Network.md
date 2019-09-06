@@ -15,7 +15,7 @@ The use of a blockchain asset makes the buying and selling of ad credits a simpl
 **Tokenomics**<br/>
 <br/>
 **Blockchain Platform**<br/>
-PPAT is a Counterparty (XCP) Asset. This is one of the most cost efficient and secure ways of creating tokenized assets. Learn more about the Counterparty project [here]<br/>
+PPAT is a Counterparty (XCP) Asset. This is one of the most cost efficient and secure ways of creating tokenized assets. Learn more about the Counterparty project [here](https://counterparty.io/platform/)<br/>
 <br/>
 **Protocol**<br/>
 The PPAT uses a proof-of-burn protocol.<br/>
@@ -35,7 +35,6 @@ Each token will be initially offered at a par rate of approximately $0.0001 per 
 Each token will buy 10,000 ad impressions.<br/>
 <br/>
 **Allocation of funds**<br/>
-<br/>
 $600,000 Payouts to Streamers<br/>
 $300,000 Stipends to Team<br/>
 $100,000 System Upgrades<br/> 
