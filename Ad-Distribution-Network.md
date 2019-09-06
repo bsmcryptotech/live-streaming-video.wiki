@@ -16,7 +16,6 @@ The use of a blockchain asset makes the buying and selling of ad credits a simpl
 <br/>
 **Blockchain Platform**<br/>
 PPAT is a Counterparty (XCP) Asset. This is one of the most cost efficient and secure ways of creating tokenized assets. Learn more about the Counterparty project [here]<br/>
-
 <br/>
 **Protocol**<br/>
 The PPAT uses a proof-of-burn protocol.<br/>
