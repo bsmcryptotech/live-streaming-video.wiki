@@ -1,5 +1,5 @@
 This Wiki contains all information pertinent to the revolutionary Live Streaming Video Platform Project brought to you by Vigilant America.<br/>
-The first deployment of this breakthrough technology is the Match Remote Work concept (MRW).<br/>
+The first deployment of this breakthrough technology is the Match Remote Work prototype (MRW).<br/>
 <br/>
 [**Project Description**](https://github.com/bsmcryptotech/live-streaming-video/wiki/Project-Description)<br/>
 [**Product Descriptions**](https://github.com/bsmcryptotech/live-streaming-video/wiki/Product-Descriptions)<br/>
