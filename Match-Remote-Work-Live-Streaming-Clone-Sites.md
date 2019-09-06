@@ -1,4 +1,8 @@
 # Business Model<br/>
+One of the core tenets of the MRW platform is the idea of personal ownership.<br/>
+Not only are we creating a space for our streamers to earn money, we are giving people the opportunity to own part of the platform.<br/>
+Our scaling model relies on having deployments of our website on several servers in different locations.<br/>
+This makes a system wide cyber attack virtually impossible.<br/>
 As an operator of one of our clone platforms, you will be able to receive income from the following sources:<br/>
 1. A percentage of tokens sent from visitors to Paid Experts or Paid Nomads on the platform.<br/>
 2. A percentage of ad revenue.<br/>
