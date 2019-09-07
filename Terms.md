@@ -1,6 +1,12 @@
 # Refund Policy<br/>
-<br/>
-Breakeven guarantee<br/>
+**Breakeven guarantee**<br/>
+The MRW platform was created to help ALL members make money.<br/>
+This may sound like a stretch goal, but we are willing to take the financial risk out of joining us.<br/>
+We are certain that anyone who follows our methods and training will generate revenue.<br/>
+If for some reason, you don't at least make enough money to cover your website licensing fees within 180 days, we will refund the difference.<br/>
+For example, if you get a $5,000 licence and only receive $3,000. We will review your___ and if you have met the min requirements, you will be eligible to exit the business and receive a $2,000 refund.<br/>
+ accountability 
+We believe in this because 
 # Privacy<br/>
 <br/>
 # FTC<br/>
