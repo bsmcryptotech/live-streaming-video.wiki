@@ -20,7 +20,6 @@ Q: What is an MVP?<br/>
 **A: A Minimum Viable Product is a product with just enough features to satisfy early customers and provide feedback for future product development.**<br/>
 <br/>
 ## **PrePaid Advertisements**<br/>
-<br/>
 Q: Is PPA just another ponzi/pyramid/recruitment scam?<br/>
 **A: No, PPA is simply a branding campaign used to attract initial advertisers to the platform. We use unconventional business models, but none of them are similar to any of those types of scam.**<br/>
 <br/>
