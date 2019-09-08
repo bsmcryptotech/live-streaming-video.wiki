@@ -12,7 +12,7 @@ This Wiki contains all information pertinent to the revolutionary Live Streaming
 The first deployment of this breakthrough technology is the Match Remote Work prototype (MRW).<br/>
 In the following documentation, you will learn about our vision, technology, business model, and community.<br/>
 Most importantly, you have a chance to be part of this revolutionary project.<br/>
-Welcome to the future of human connectivity!<br/>
+**Welcome to the future of human connectivity!**<br/>
 <br/>
 [**Project Description**](https://github.com/bsmcryptotech/live-streaming-video/wiki/Project-Description)<br/>
 [**Product Descriptions**](https://github.com/bsmcryptotech/live-streaming-video/wiki/Product-Descriptions)<br/>
