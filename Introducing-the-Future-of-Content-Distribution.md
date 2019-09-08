@@ -6,7 +6,7 @@ We are inundated with all types of sensory stimulation.<br/>
 From our research, live streaming video is the most efficient method of engagement we have seen thus far.<br/>
 Unfortunately, big corporations are using this technology for insidious purposes.<br/>
 They have created a surveillance grid and are consistently violating our rights and exploiting our talents.<br/>
-The solution is simple. We need our own content distribution network!<br/>
+The solution is simple. _We need our own content distribution network!_<br/>
 <br/>
 This Wiki contains all information pertinent to the revolutionary Live Streaming Video Platform Project brought to you by Vigilant America.<br/>
 The first deployment of this breakthrough technology is the Match Remote Work prototype (MRW).<br/>
