@@ -7,5 +7,7 @@ This requires XCP tokens and a counterwallet.
 <br/>
 **2. The PrePaid Advertisements Marketplace.**<br/>
 We will create your wallet, manage your tokens, and handle the sale of your tokens for you. (Additional fees may apply.)<br/> 
-[Become a part of the PPAT community now!](https://vigilantamerica.ecwid.com)
-<br/>[If you truly wish to participate but lack the funds, you should consult our list of vetted loan vendors.](https://github.com/bsmcryptotech/live-streaming-video/wiki/Funding-Partners)<br/>
+[Become a part of the PPAT community now!](https://vigilantamerica.ecwid.com)<br/>
+<br/>
+**Financial Assistance**<br/>
+[If you truly wish to participate but lack the funds, you should consult our list of vetted loan vendors.](https://github.com/bsmcryptotech/live-streaming-video/wiki/Funding-Partners)<br/>
