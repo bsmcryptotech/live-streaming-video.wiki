@@ -26,4 +26,5 @@ Q: Is PPA just another ponzi/pyramid/recruitment scam?<br/>
 Q: Why do I need to buy tokens in order to advertise on the platform?<br/>
 **A: The fastest most accurate method to transfer value is by using distributed ledger technology. It only makes sense to integrate blockchain into our ad delivery network?**<br/>
 <br/>
-Q:  
+Q: Will there be a PPAT ICO?<br/>
+**No.** <br/>
