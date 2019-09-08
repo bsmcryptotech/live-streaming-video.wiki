@@ -1,3 +1,11 @@
+# YOU should be paid for YOUR content, time, and talent..._shouldn't YOU_?
+Since the dawn of time, humans have continually optimized ways to communicate and form connections.<br/>
+From hieroglyphics, to notes in bottles, to telegraphs, our content distribution systems have greatly evolved.<br/>
+Fast forward to modern day society.<br/>
+We are inundated with all types of sensory stimulation.<br/>
+From our research, live streaming video is the most efficient method of engagement we have seen thus far.<br/>
+Unfortunately, big corporations are violating our rights and exploiting our talents.<br/>
+This has to stop!<br/>
 This Wiki contains all information pertinent to the revolutionary Live Streaming Video Platform Project brought to you by Vigilant America.<br/>
 The first deployment of this breakthrough technology is the Match Remote Work prototype (MRW).<br/>
 <br/>
