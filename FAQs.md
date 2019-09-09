@@ -33,3 +33,6 @@ Q: Why do I need to buy tokens in order to advertise on the platform?<br/>
 <br/>
 Q: Will there be a PPAT ICO?<br/>
 **No.** <br/>
+<br/>
+Q: I'm ready to buy some PPAT. How can I?<br/>
+**A: [The info is here.](https://github.com/bsmcryptotech/live-streaming-video/wiki/Buy-into-the-Platform)**
