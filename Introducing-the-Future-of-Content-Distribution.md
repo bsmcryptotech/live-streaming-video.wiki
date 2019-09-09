@@ -1,6 +1,6 @@
 # YOU should be paid for YOUR content, time, and talent..._shouldn't YOU_?
 Since the dawn of time, humans have continually optimized ways to communicate and form connections.<br/>
-From hieroglyphics, to notes in bottles, to telegraphs, our content distribution systems have greatly evolved.<br/>
+From hieroglyphics, to notes in bottles, to telegraphs, to telephones, our content distribution systems have greatly evolved.<br/>
 Fast forward to modern day society.<br/>
 We are inundated with all types of sensory stimulation.<br/>
 From our research, live streaming video is the most efficient method of engagement we have seen thus far.<br/>
