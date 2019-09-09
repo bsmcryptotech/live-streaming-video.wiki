@@ -1,7 +1,7 @@
 # PrePaid Advertisements<br/>
 **Intro**<br/>
 Ad revenue will be one of the major sources of financial stability for the MRW platform.<br/>
-The Vigilant America marketing division, PrePaid Advertisements (PPA), is responsible for handling all aspects of the initial advertising value and production chains.<br/>
+The Vigilant America marketing division has developed PrePaid Advertisements (PPA), to handle all aspects of the initial advertising value and production chains.<br/>
 <br/>
 **Distribution Model**<br/>
 PPA uses modular approach to distributing banners and text-based ads.<br/>
