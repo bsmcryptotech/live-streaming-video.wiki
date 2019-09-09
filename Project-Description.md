@@ -10,5 +10,5 @@ Live streaming video integration: Jitsi Meet.<br/>
 Blockchain integration: 3rd party integration TBA<br/>
 Ad network: PrePaid Advertisements<br/>
 # Roadmap<br/>  
-9/10/19 Full sales package complete and presenting to prospects.<br/>
+9/10/19 First draft sales package complete and delivered to the Marketing division.<br/>
 9/30/19 First pre-seed funding applications.<br/>
