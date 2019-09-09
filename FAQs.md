@@ -15,7 +15,8 @@ Q: What exactly is Match Remote Work?<br/>
 <br/>
 Q: What makes MRW different from all of the other online communities?<br/>
 **A: 1. MRW uses proprietary technology to integrate live streaming capabilities, blockchain, and unique, proven business models.<br/>
-2. We use these business models to equitably share our revenue with our content contributors.**<br/>
+2. We use these business models to equitably share our revenue with our content contributors.<br/>
+3. We are growing our community organically in order to keep bots, fake profiles, and catfish off the platform.**<br/>
 <br/>
 Q: What is an MVP?<br/>
 **A: A Minimum Viable Product is a product with just enough features to satisfy early customers and provide feedback for future product development.**<br/>
