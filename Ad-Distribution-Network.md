@@ -41,5 +41,8 @@ Each token will buy 10,000 ad impressions.<br/>
 $600,000 Payouts to Streamers<br/>
 $300,000 Stipends to Team<br/>
 $100,000 System Upgrades<br/> 
+<br/>
+Ready to take the leap?<br/>
+You can buy-in to the PPAT offering without buying BTC or XCP by going to our [secure ecommerce store.](https://vigilantamerica.ecwid.com)
 
  
