@@ -43,6 +43,6 @@ $300,000 Stipends to Team<br/>
 $100,000 System Upgrades<br/> 
 <br/>
 Ready to take the leap?<br/>
-You can buy-in to the PPAT offering without buying BTC or XCP by going to our [secure ecommerce store.](https://vigilantamerica.ecwid.com)
+You can buy-in to the PPAT by clicking [here.](https://github.com/bsmcryptotech/live-streaming-video/wiki/Buy-into-the-Platform)
 
  
