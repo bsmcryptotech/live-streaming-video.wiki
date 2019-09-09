@@ -2,9 +2,9 @@
 **Intro**<br/>
 Ad revenue will be one of the major sources of financial stability for the MRW platform.<br/>
 The Vigilant America marketing division has developed PrePaid Advertisements (PPA), to handle all aspects of the initial advertising value and production chains.<br/>
-<br/>
+<br/> 
 **Distribution Model**<br/>
-PPA uses modular approach to distributing banners and text-based ads.<br/>
+PPA uses a modular approach to distributing banners and text-based ads.<br/>
 Each advertiser can select exactly when and where they receive impressions.<br/>
 To learn more about the network of websites, read the [product description for our clone website offering.](https://github.com/bsmcryptotech/live-streaming-video/wiki/Match-Remote-Work-Live-Streaming-Clone-Sites)
 <br/><br/>
