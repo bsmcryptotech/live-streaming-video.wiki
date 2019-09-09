@@ -8,7 +8,11 @@ As an operator of one of our clone platforms, you will be able to receive income
 2. A percentage of ad revenue.<br/>
 3. Passive income from the network.<br/> 
 
-Decentralized Live Streaming Video Platform
+We will begin selling licences to our platform once we have received sufficient interest from video streamers and advertisers.<br/>
+An entire clone website licence will cost $10,000.<br/>
+Partial licences will be available starting at $1,000.<br/>
+To join our waiting list, please 
+To be plac ecentralized Live Streaming Video Platform
 Product description
 Vigilant America Software Licensing Dept.
 
